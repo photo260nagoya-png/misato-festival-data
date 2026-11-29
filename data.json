@@ -104,7 +104,8 @@
       "dates": "2027年10月30日（土）〜11月3日（水・祝）",
       "tail": "2027年の出展作家、企画、ご協賛・お手伝いの募集については、今後ウェブサイトで順次お知らせします。"
     },
-    "appNote": "※本アプリは公式サイト（gallery0369）の公開情報をもとにした試作版です。"
+    "appNote": "※本アプリは公式サイト（gallery0369）の公開情報をもとにした試作版です。",
+    "heroImg": "https://photo260nagoya-png.github.io/misato-festival-data/images/hero.jpg"
   },
   "papers": {
     "heading": "論文",
@@ -342,7 +343,8 @@
       "x": 0.889,
       "y": 0.61,
       "lat": 34.72501,
-      "lng": 136.38526
+      "lng": 136.38526,
+      "img": "https://photo260nagoya-png.github.io/misato-festival-data/images/work-matsubara.jpg"
     },
     {
       "artist": "渡部さとる",
