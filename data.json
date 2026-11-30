@@ -138,6 +138,34 @@
       }
     ]
   },
+  "archive": {
+    "heading": "アーカイブ",
+    "intro": "これまでに開催した芸術祭の記録です。",
+    "items": [
+      {
+        "title": "第1回 みさと100m写真芸術祭 2026",
+        "dates": "2026年10月31日〜11月3日",
+        "director": "中澤賢",
+        "directorRole": "総合芸術監督",
+        "venue": "gallery0369周辺（津市美里町）",
+        "img": "https://photo260nagoya-png.github.io/misato-festival-data/images/hero.jpg",
+        "artists": [
+          "渡部さとる",
+          "荻野良樹",
+          "高瀬ユメ",
+          "知花亜美",
+          "PIDAN",
+          "嘉藤美緒",
+          "多田洋",
+          "松原豊",
+          "北桂樹コレクション"
+        ],
+        "note": "開催の詳細は公式ページをご覧ください。",
+        "url": "https://gallery0369.jp/exhibition/misato100m_photoartfestival2026/",
+        "urlLabel": "公式ページ（gallery0369）"
+      }
+    ]
+  },
   "donate": {
     "title": "寄付・協賛",
     "intro": "みさと100ｍ写真芸術祭は、総合芸術監督の中澤賢、企画・進行の北桂樹、運営管理の松原豊の三人が資金を持ち寄って運営している、手づくりの写真祭です。活動を支えてくださる企業・団体・個人の皆さまを募集しています。",
