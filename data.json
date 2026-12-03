@@ -179,13 +179,23 @@
    "heading": "ご協賛いただいた皆さま",
    "items": [
     {
-     "name": "サンプル株式会社"
+     "name": "サンプル株式会社",
+     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sample-logo.png"
     },
     {
-     "name": "サンプル商店"
-    },
+     "name": "サンプル商店",
+     "logo": ""
+    }
+   ]
+  },
+  "donors": {
+   "heading": "ご寄付いただいた皆さま",
+   "items": [
     {
      "name": "山田太郎（サンプル）"
+    },
+    {
+     "name": "佐藤花子（サンプル）"
     }
    ]
   }
