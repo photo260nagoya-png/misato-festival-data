@@ -180,19 +180,23 @@
    "items": [
     {
      "name": "plus-alpha.tv",
-     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-plusalpha.png"
+     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-plusalpha.png",
+     "url": "http://plus-alpha.tv/"
     },
     {
      "name": "PHOTO GALLERY FLOW NAGOYA",
-     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-flow.png"
+     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-flow.png",
+     "url": "https://www.photo260nagoya.com/"
     },
     {
      "name": "Hibicore",
-     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-hibicore.png"
+     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-hibicore.png",
+     "url": "https://hibicore.com/"
     },
     {
      "name": "第七劇場",
-     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-dainana.png"
+     "logo": "https://photo260nagoya-png.github.io/misato-festival-data/images/sponsor-dainana.png",
+     "url": "https://dainanagekijo.org"
     }
    ]
   },
