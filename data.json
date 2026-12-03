@@ -184,17 +184,17 @@
  },
  "spots": [
   {
-   "artist": "北桂樹（コレクション出展）",
+   "artist": "渡部さとる",
    "bio": "",
-   "id": "g0369-1",
+   "id": "watanabe",
    "num": 1,
    "place": "gallery0369（メイン会場）",
-   "statement": "北桂樹のコレクションから写真作品を紹介します。Michael Kenna／マイケル・ケンナ、Harry Callahan／ハリー・キャラハンの作品をgallery0369で展示します。※作家本人による出展ではなく、コレクション作品としての展示です。",
-   "url": "https://keijukita.com/",
-   "urlLabel": "北桂樹 Webサイト",
-   "work": "コレクション展示",
-   "x": 0.633,
-   "y": 0.44,
+   "statement": "写真作品と写真集を展示。",
+   "url": "https://www.instagram.com/watanabesatoru2b/",
+   "urlLabel": "Instagram",
+   "work": "“da.gasita”",
+   "x": 0.378,
+   "y": 0.535,
    "lat": 34.7249992,
    "lng": 136.3844058
   },
@@ -208,6 +208,21 @@
    "url": "https://gallery0369.jp/",
    "urlLabel": "gallery0369 Webサイト",
    "work": "地域写真アーカイブ展示（制作：松原豊）",
+   "x": 0.633,
+   "y": 0.44,
+   "lat": 34.7249992,
+   "lng": 136.3844058
+  },
+  {
+   "artist": "北桂樹（コレクション出展）",
+   "bio": "",
+   "id": "g0369-1",
+   "num": 1,
+   "place": "gallery0369（メイン会場）",
+   "statement": "北桂樹のコレクションから写真作品を紹介します。Michael Kenna／マイケル・ケンナ、Harry Callahan／ハリー・キャラハンの作品をgallery0369で展示します。※作家本人による出展ではなく、コレクション作品としての展示です。",
+   "url": "https://keijukita.com/",
+   "urlLabel": "北桂樹 Webサイト",
+   "work": "コレクション展示",
    "x": 0.633,
    "y": 0.44,
    "lat": 34.7249992,
@@ -333,21 +348,6 @@
    "lat": 34.72501,
    "lng": 136.38526,
    "img": "https://photo260nagoya-png.github.io/misato-festival-data/images/work-matsubara.jpg"
-  },
-  {
-   "artist": "渡部さとる",
-   "bio": "",
-   "id": "watanabe",
-   "num": 1,
-   "place": "gallery0369（メイン会場）",
-   "statement": "写真作品と写真集を展示。",
-   "url": "https://www.instagram.com/watanabesatoru2b/",
-   "urlLabel": "Instagram",
-   "work": "“da.gasita”",
-   "x": 0.378,
-   "y": 0.535,
-   "lat": 34.7249992,
-   "lng": 136.3844058
   }
  ]
 }
